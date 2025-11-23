@@ -1,36 +1,93 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Xtreach AI Website
+
+A modern, clean website for Xtreach AI built with Next.js, TypeScript, and Tailwind CSS. The design is inspired by modern design agency websites with a focus on clean aesthetics, thoughtful typography, and excellent user experience.
+
+## Features
+
+- **Homepage**: Hero section, services preview, team showcase, testimonials, pricing, FAQ, and awards
+- **Services Page**: Detailed service grid, case studies, pricing teaser, and FAQ
+- **Contact Page**: Contact form with validation, contact information, and lead magnets
+- **Work Page**: Portfolio showcase
+- **Pricing Page**: Pricing plans
+
+## Tech Stack
+
+- **Next.js 16** - React framework with App Router
+- **TypeScript** - Type-safe development
+- **Tailwind CSS 4** - Utility-first CSS framework
+- **Google Fonts** - Inter (sans-serif) and Playfair Display (serif/italic)
 
 ## Getting Started
 
-First, run the development server:
+### Installation
+
+```bash
+npm install
+```
+
+### Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+### Production
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+├── app/
+│   ├── contact/          # Contact page
+│   ├── pricing/          # Pricing page
+│   ├── services/         # Services page
+│   ├── work/             # Work/Portfolio page
+│   ├── globals.css       # Global styles
+│   ├── layout.tsx        # Root layout
+│   └── page.tsx          # Homepage
+├── components/
+│   ├── Button.tsx        # Reusable button component
+│   ├── FAQ.tsx           # FAQ accordion component
+│   ├── Footer.tsx        # Footer component
+│   └── Header.tsx        # Header/Navigation component
+└── public/               # Static assets
+```
 
-## Deploy on Vercel
+## Design Features
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Clean, modern design with ample white space
+- Soft pastel gradient backgrounds
+- Rounded pill-shaped CTA buttons
+- Responsive design (mobile-first approach)
+- Accessible form validation
+- Smooth animations and transitions
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Pages
+
+1. **Homepage** (`/`) - Main landing page with all key sections
+2. **Services** (`/services`) - Detailed service offerings
+3. **Contact** (`/contact`) - Contact form and information
+4. **Work** (`/work`) - Portfolio and case studies
+5. **Pricing** (`/pricing`) - Pricing plans
+
+## Customization
+
+- Update colors in `app/globals.css` and component files
+- Modify content in respective page files
+- Add/remove services in `app/services/page.tsx`
+- Update contact information in `app/contact/page.tsx` and `components/Footer.tsx`
+
+## License
+
+This project is private and proprietary.
